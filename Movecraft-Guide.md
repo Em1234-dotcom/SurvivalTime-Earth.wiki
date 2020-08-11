@@ -26,3 +26,6 @@ Moving the vehicle is relatively simple, it requires a wooden stick. The stick a
 ### Part 5:
 Additionally you can use the [helm] sign which creates a sign that allows you to rotate by right clicking different sides of the sign.
 
+![](https://i.imgur.com/hD7TFms_d.jpg?maxwidth=640&shape=thumb&fidelity=medium)
+
+That’s it! You’ve learnt the basics of Movecraft! Good luck building your vehicles!
